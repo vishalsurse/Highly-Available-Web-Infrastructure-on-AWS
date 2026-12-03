@@ -305,7 +305,7 @@ AWS Infrastructure
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/tushar-2902/Highly-Available-Web-Infrastructure-on-AWS.git
+git clone https://github.com/vishalsurse/Highly-Available-Web-Infrastructure-on-AWS.git
 ```
 
 Move into the Terraform project:
