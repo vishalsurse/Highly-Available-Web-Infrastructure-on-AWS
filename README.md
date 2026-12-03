@@ -600,32 +600,4 @@ Jenkins
 GitHub
 ```
 
-creates an automated Infrastructure as Code workflow where infrastructure can be provisioned, modified, validated and deployed in a consistent manner.
 
----
-
-# 👨‍💻 Author
-
-## Tushar Mishra
-
-**Cloud & DevOps Enthusiast**
-
-GitHub:  
-https://github.com/tushar-2902
-
-Repository:  
-https://github.com/tushar-2902/Highly-Available-Web-Infrastructure-on-AWS
-
----
-
-# ⭐ Support
-
-If you found this project useful or interesting, please consider giving the repository a ⭐.
-
-It helps support and motivate further Cloud, DevOps and Infrastructure as Code projects.
-
----
-
-## 📜 License
-
-This project is created for **learning, experimentation and portfolio purposes**.
