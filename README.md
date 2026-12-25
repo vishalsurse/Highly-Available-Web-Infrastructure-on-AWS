@@ -1,4 +1,4 @@
-# 🚀 Highly Available Web Infrastructure on AWS
+# 🚀 Highly Available Web Infrastructure on AWS.
 
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws)
 ![Terraform](https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-7B42BC?logo=terraform)
